@@ -2,4 +2,6 @@
  db.properties
  # arquivos gerados na compiacao
  bin/
+ *.class
+
 
