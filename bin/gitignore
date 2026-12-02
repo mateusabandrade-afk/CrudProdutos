@@ -1,0 +1,5 @@
+ # arquivo com a senha do mySQL:
+ db.properties
+ # arquivos gerados na compiacao
+ bin/
+
