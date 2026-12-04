@@ -30,24 +30,24 @@ public class telaProduto extends JFrame {
 
 
     JButton btnSalvar = new JButton("Salvar");
-    JButton btnAlterar = new JButton("Alterar");
+    JButton btnAlterar = new JButton("Alterar"); //jButton serve para mostrar um botao qu podemos clicar nele
     JButton btnExcluir = new JButton("Excluir");
     JButton btnLimpar = new JButton("Limpar");
 
 
     // Desafio 4: campo e botão de pesquisa
-    JLabel lblPesquisa = new JLabel("Pesquisar:");
+    JLabel lblPesquisa = new JLabel("Pesquisar:"); // Jlebel serve para indicar  aonde escrever
     JTextField txtPesquisa = new JTextField();
     JButton btnPesquisar = new JButton("Pesquisar");
 
 
     // A tabela: o modelo guarda os dados, o JTable mostra
-    String[] colunas = {"ID", "Código", "Descrição", "Preço", "Estoque"};
+    String[] colunas = {"ID", "Código", "Descrição", "Preço", "Estoque"}; // coluna serve para organizar o codigo
 
 
     DefaultTableModel modelo = new DefaultTableModel(colunas, 0) {
         public boolean isCellEditable(int linha, int coluna) {
-            return false; // a tabela é só para consulta
+            return false; 
         }
     };
 
@@ -183,7 +183,7 @@ public class telaProduto extends JFrame {
     }
 
 
-    // Apaga as linhas antigas e coloca a lista recebida na tabela
+    
     private void preencherTabela(List<Produto> produtos) {
         modelo.setRowCount(0);
 

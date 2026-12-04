@@ -15,3 +15,5 @@ public class texteConecao {
         }
     }
 }
+// essa parte serve para realizar um teste de conexao, para ver se a conexao
+//  entre o java e o  mySQL deu certo

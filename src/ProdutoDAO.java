@@ -74,7 +74,7 @@ public class ProdutoDAO {
         }
     }
 
-
+    
     // D - Delete: exclui o produto com este id
     public int excluir(int id) throws SQLException {
         String sql = "DELETE FROM produto WHERE id = ?";
@@ -92,7 +92,7 @@ public class ProdutoDAO {
     }
 
 
-    // Desafio 1: busca um produto pelo código (null se não existir)
+
     public Produto buscarPorCodigo(String codigo) throws SQLException {
         String sql = "SELECT id, codigo, descricao, preco, estoque "
                    + "FROM produto WHERE codigo = ?";
@@ -117,7 +117,7 @@ public class ProdutoDAO {
     }
 
 
-    // Desafio 2: produtos com estoque menor que o limite, do menor para o maior
+    
     public List<Produto> listarEstoqueBaixo(int limite) throws SQLException {
         List<Produto> lista = new ArrayList<>();
 
@@ -145,7 +145,7 @@ public class ProdutoDAO {
     }
 
 
-    // Desafio 3: soma de preço x estoque de todos os produtos
+    
     public double valorTotalEstoque() throws SQLException {
         String sql = "SELECT SUM(preco * estoque) FROM produto";
 
@@ -156,7 +156,7 @@ public class ProdutoDAO {
 
 
             if (rs.next()) {
-                return rs.getDouble(1); // SUM sem linhas devolve NULL -> 0.0
+                return rs.getDouble(1); 
             }
         }
 
@@ -165,7 +165,7 @@ public class ProdutoDAO {
     }
 
 
-    // Desafio 4: busca produtos cuja descrição contém o trecho
+    
     public List<Produto> buscarPorDescricao(String trecho) throws SQLException {
         List<Produto> lista = new ArrayList<>();
 
@@ -193,7 +193,7 @@ public class ProdutoDAO {
     }
 
 
-    // Auxiliar: converte a linha atual do ResultSet em Produto
+    
     private Produto montarProduto(ResultSet rs) throws SQLException {
         return new Produto(
             rs.getInt("id"),
@@ -204,3 +204,5 @@ public class ProdutoDAO {
         );
     }
 }
+
+
